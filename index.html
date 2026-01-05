@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Shape Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Shape Generator</h2>
+
+    <div class="inputs">
+
+        <label>Circle Count</label>
+        <input type="number" id="circleCount" value="0">
+        <input type="color" id="circleColor">
+
+        <label>Square Count</label>
+        <input type="number" id="squareCount" value="0">
+        <input type="color" id="squareColor">
+
+        <label>Rectangle Count</label>
+        <input type="number" id="rectangleCount" value="0">
+        <input type="color" id="rectangleColor">
+
+        <label>Triangle Count</label>
+        <input type="number" id="triangleCount" value="0">
+        <input type="color" id="triangleColor">
+
+        <label>Rhombus Count</label>
+        <input type="number" id="rhombusCount" value="0">
+        <input type="color" id="rhombusColor">
+
+        <label>Parallelogram Count</label>
+        <input type="number" id="paraCount" value="0">
+        <input type="color" id="paraColor">
+
+    </div>
+
+    <div class="buttons">
+        <button onclick="generateShapes()">Generate</button>
+        <button class="reset" onclick="resetShapes()">Reset</button>
+    </div>
+
+    <h3>Total Shapes: <span id="totalShapes">0</span></h3>
+
+    <div id="shapeContainer"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

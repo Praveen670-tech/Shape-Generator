@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+}
+
+.container {
+    width: 700px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background: #4caf50;
+    color: white;
+    border-radius: 5px;
+}
+
+.reset {
+    background: #e53935;
+}
+
+#shapeContainer {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Shapes */
+.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.square {
+    width: 50px;
+    height: 50px;
+}
+
+.rectangle {
+    width: 80px;
+    height: 50px;
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-bottom: 50px solid;
+}
+
+.rhombus {
+    width: 50px;
+    height: 50px;
+    transform: rotate(45deg);
+}
+
+.parallelogram {
+    width: 80px;
+    height: 50px;
+    transform: skew(20deg);
+}
